@@ -1,11 +1,317 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <title>Portfolio</title>
 </head>
+
 <body>
-    
+    <body>
+        <input type="checkbox" id="dark-toggle" hidden>
+        </label>
+    <!-- NAVBAR -->
+    <nav>
+        <div class="left">
+            <span class="name">JR Dullin Maghanoy</span>
+
+            <label for="dark-toggle" class="theme-btn to-dark" title="Switch to dark mode">
+    <i class="fa-solid fa-sun"></i>
+</label>
+
+<label for="dark-toggle" class="theme-btn to-light" title="Switch to light mode">
+    <i class="fa-solid fa-moon"></i>
+</label>
+            <a href="#about" class="about-btn"></a>
+        </div>
+
+        <div class="right">
+            <a href="https://github.com/jrdullin-codes" target="_blank" rel="noopener noreferrer">
+               <i class="fa-brands fa-github"></i> 
+               <span>GitHub</span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/j-r-maghanoy-391890452/" target="_blank" rel="noopener noreferrer">
+               <i class="fa-brands fa-linkedin"></i>
+               <span>Linkedin</span>
+            </a>
+
+            <a href="mailto:jr.maghanoy@nmsc.edu.ph" target="_blank" rel="noopener noreferrer">
+               <i class="fa-solid fa-envelope"></i>
+               <span>Email</span>
+            </a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- SECTION 1 : HERO -->
+        <section class="hero-section">
+            <div class="text">
+                <h2>Hi, I'm JR 👋</h2>
+                <p> I'm a first-year BSIT student at the University of Northwestern Mindanao (UNM)
+    in Tangub City. I'm learning web development with HTML and CSS, and I'm
+    building my programming skills with Python. I also use AI tools to learn
+    faster and solve problems. This portfolio is my way of showing what I'm
+    working on as I grow as a developer.
+                </p>
+
+                <div class="links">
+                    <a href="#skills">
+                        <i class="fa-solid fa-code"></i> 
+                        <span>Skills</span>
+                    </a>
+                    
+                    <a href="#projects">
+                        <i class="fa-solid fa-diagram-project"></i>
+                        <span>Projects</span>
+                    </a>
+                    
+                    <a href="#contact">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>Contact</span>
+                    </a>  
+
+                    <a href="#message">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        <span>Direct Message</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="headshot">
+                <a href="#about">
+                <img src="images/profile.jpg" alt="JR Dullin Headshot">
+                <!-- <a href="#about" class="about-btn">
+                    <i class="fa-solid fa-user"></i>
+                    <span>About Me</span> -->
+                </a>
+            </div>
+        </section>
+
+        <!-- SECTION 1.5 : About Me -->
+<section id="about">
+    <h2>ABOUT ME</h2>
+
+    <p class="about-text">
+       I graduated from St. Joseph High School of Sinacaban Inc. in 2025-2026.
+    When I'm bored, I do AI affiliate work as a hobby. I also enjoy reading
+    self-help books, playing chess and solving Rubik's cubes.
+    </p>
+
+    <div class="about-cards">
+        <div class="about-card">
+            <h3>2025-2026</h3>
+            <div class="about-image">
+                <a href="#zoom1">
+                    <img src="images/Aboutme1.jpg" alt="Me in school year 2025-2026">
+                </a>
+            </div>
+        </div>
+
+        <div class="about-card">
+            <h3>Hobby</h3>
+            <div class="about-image">
+                <a href="#zoom2">
+                    <img src="images/Aboutme2.jpg" alt="My hobby">
+                </a>
+            </div>
+        </div>
+
+        <div class="about-card">
+            <h3>My Interest</h3>
+            <div class="about-image">
+                <a href="#zoom3">
+                    <img src="images/Aboutme3.jpg" alt="My interest">
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ZOOM OVERLAYS (keep these OUTSIDE the cards) -->
+<a href="#about" class="zoom-overlay" id="zoom1">
+    <img src="images/Aboutme1.jpg" alt="Me in school year 2025-2026">
+</a>
+
+<a href="#about" class="zoom-overlay" id="zoom2">
+    <img src="images/Aboutme2.jpg" alt="My hobby">
+</a>
+
+<a href="#about" class="zoom-overlay" id="zoom3">
+    <img src="images/Aboutme3.jpg" alt="My interest">
+</a>
+
+        <!-- SECTION 2 : Skills -->
+<section id="skills">
+    <h2>SKILLS</h2>
+
+    <div class="skills-panel">
+        <div class="skill">
+            <span class="skill-name">Python</span>
+            <div class="bar">
+                <div class="fill" style="--level: 60%"></div>
+                <span class="value">60%</span>
+            </div>
+        </div>
+
+        <div class="skill">
+            <span class="skill-name">HTML</span>
+            <div class="bar">
+                <div class="fill" style="--level: 60%"></div>
+                <span class="value">60%</span>
+            </div>
+        </div>
+
+        <div class="skill">
+            <span class="skill-name">CSS</span>
+            <div class="bar">
+                <div class="fill" style="--level: 60%"></div>
+                <span class="value">60%</span>
+            </div>
+        </div>
+
+        <div class="skill">
+            <span class="skill-name">AI Prompting</span>
+            <div class="bar">
+                <div class="fill" style="--level: 70%"></div>
+                <span class="value">70%</span>
+            </div>
+        </div>
+
+        <div class="skill">
+            <span class="skill-name">Java</span>
+            <div class="bar">
+                <div class="fill" style="--level: 1%"></div>
+                <span class="value">1%</span>
+            </div>
+        </div>
+    </div>
+</section>
+            
+        <!-- SECTION 3 : Projects -->
+<section id="projects">
+    <h2>PROJECTS</h2>
+
+    <div class="projects-panel">
+        <div class="project">
+            <h3>Python</h3>
+            <div class="project-image">
+                <img src="images/project1.png" alt="Project 1 screenshot">
+            </div>
+        </div>
+
+        <div class="project">
+            <h3>Html</h3>
+            <div class="project-image">
+                <img src="images/project2.png" alt="Project 2 screenshot">
+            </div>
+        </div>
+
+        <div class="project">
+            <h3>Css</h3>
+            <div class="project-image">
+                <img src="images/project3.png" alt="Project 3 screenshot">
+            </div>
+        </div>
+
+        <div class="project">
+            <h3>AI Prompting</h3>
+            <div class="project-image">
+                <img src="images/project4.png" alt="Project 4 screenshot">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- IMAGE ZOOM -->
+<div class="lightbox" id="lightbox">
+    <span class="lightbox-close">&times;</span>
+    <img src="" alt="Zoomed project image" id="lightbox-img">
+</div>
+
+<script>
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightbox-img");
+
+    // open: click any project picture
+    document.querySelectorAll(".project-image img").forEach(function (img) {
+        img.addEventListener("click", function () {
+            lightboxImg.src = img.src;
+            lightboxImg.alt = img.alt;
+            lightbox.classList.add("open");
+        });
+    });
+
+    // close: click anywhere on the overlay
+    lightbox.addEventListener("click", function () {
+        lightbox.classList.remove("open");
+    });
+
+    // close: press Escape
+    document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") {
+            lightbox.classList.remove("open");
+        }
+    });
+</script>
+
+        <!-- SECTION 4 : Contact -->
+<section id="contact">
+    <h2>CONTACTS</h2>
+
+    <div class="contact-table">
+        <div class="contact-row">
+            <span class="contact-label">Facebook</span>
+            <a href="https://www.facebook.com/profile.php?id=61585545472239" target="_blank" rel="noopener noreferrer">https://www.facebook.com/profile.php?id=61585545472239</a>
+        </div>
+
+        <div class="contact-row">
+            <span class="contact-label">Email</span>
+           <a href="mailto:jr.maghanoy@nmsc.edu.ph">jr.maghanoy@nmsc.edu.ph</a>
+        </div>
+
+        <div class="contact-row">
+            <span class="contact-label">GitHub</span>
+            <a href="https://github.com/jrdullin-codes" target="_blank" rel="noopener noreferrer">https://github.com/jrdullin-codes</a>
+        </div>
+
+        <div class="contact-row">
+            <span class="contact-label">LinkedIn</span>
+            <a href="https://www.linkedin.com/in/j-r-maghanoy-391890452/" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/in/j-r-maghanoy-391890452/</a>
+        </div>
+    </div>
+</section>
+       <!-- SECTION 5 : Send Message -->
+        <section id="message">
+    <h2>SEND A MESSAGE</h2>
+
+    <iframe
+        class="jotform-embed"
+        src="https://form.jotform.com/263313807709056"
+        title="Send a message to JR">
+    </iframe>
+</section>
+
+<!-- FLOATING NAV (appears after scrolling) -->
+    <div class="floating-nav">
+    <a href="#">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+     <a href="#message">Direct Message</a>
+</div>
+
+    </main>
 </body>
 </html>
